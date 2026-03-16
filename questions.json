@@ -1,0 +1,269 @@
+{
+  "heading": "G4_Subtracting 3-Digit Numbers from 3-Digit Numbers with Borrowing",
+  "topics": [
+    {
+        "heading": "Subtracting 3-Digit Numbers from 3-Digit Numbers with Borrowing",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "At the cave entrance, Ayan counts 583 ancient coins on a stone ledge. He uses 325 coins to open the next passage.<br>How many coins are left on the ledge?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["5","8","3"],
+    "bottom": ["3","2","5"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["2","5","8"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Just inside the cave, a stone shelf shows 741 ancient coins carved on it. Ayan takes 516 coins to open a narrow path.<br>How many coins are left?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["7","4","1"],
+    "bottom": ["5","1","6"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["2","2","5"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Moving deeper, Mia notices 864 glowing crystals on another shelf. She removes 437 crystals to light the cave path.<br>How many crystals remain?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["8","6","4"],
+    "bottom": ["4","3","7"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["4","2","7"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Further inside, a small stone box holds 328 ancient coins.<br>Ayan uses 136 coins to unlock a hidden door.<br>How many coins remain in the box?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["3","2","8"],
+    "bottom": ["1","3","6"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["1","9","2"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "On a nearby cave tablet, 758 ancient coins are recorded.<br>Ayan removes 467 coins to unlock the next passage.<br>How many coins are left?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["7","5","8"],
+    "bottom": ["4","6","7"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["2","9","1"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "In the next chamber, a shelf shows 965 glowing crystals.<br>Mia removes 783 crystals to light the way forward.<br>How many crystals remain?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["9","6","5"],
+    "bottom": ["7","8","3"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["1","8","2"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Inside the cave, Mia sees 380 glowing crystals on a stone platform. She collects 126 crystals to power a puzzle door.<br>How many crystals remain on the platform?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["3","8","0"],
+    "bottom": ["1","2","6"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["2","5","4"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Ayan counted 670 silver coins on a stone shelf. He used 145 coins to open a hidden lock.<br>How many coins are left?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["6","7","0"],
+    "bottom": ["1","4","5"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["5","2","5"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Mia saw 960 crystals glowing in the cave. She collected 247 crystals for the puzzle.<br>How many crystals remain?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["9","6","0"],
+    "bottom": ["2","4","7"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["7","1","3"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Ayan found 803 lanterns in a hidden chamber. He used 361 lanterns to light the tunnel.<br>How many lanterns remain?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["8","0","3"],
+    "bottom": ["3","6","1"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["4","4","2"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Mia counted 905 silver keys on another stone shelf. She removed 474 keys to open secret doors. <br>How many keys are left?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["9","0","5"],
+    "bottom": ["4","7","4"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["4","3","1"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Near a stone pillar in the cave, Ayan finds 403 ancient coins in a chest. He uses 262 coins to unlock a secret door.<br>How many coins remain in the chest?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["4","0","3"],
+    "bottom": ["2","6","2"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["1","4","1"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "At the treasure vault, Mia finds 200 ancient coins in a stone chest. She uses 56 coins to open the final lock.<br>How many coins remain in the chest?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["2","0","0"],
+    "bottom": [null,"5","6"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["1","4","4"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Ayan counted 800 ancient coins in a stone chest. He used 479 coins to unlock a secret door.<br>How many coins remain?"
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["8","0","0"],
+    "bottom": ["4","7","9"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["3","2","1"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Finally, Mia saw 900 glowing crystals in the cave. She collected 186 crystals for the puzzle.<br>How many crystals are left?"
+    ],
+   "type": "addition",
+    "layout": {
+    "carry": [null,"_","_"],
+    "place": ["H","T", "O"],
+    "top": ["9","0","0"],
+    "bottom": ["1","8","6"],
+    "result": ["_","_","_"]
+    
+  },
+  "input": ["","",""],
+  "answer": ["7","1","4"]
+  }
+]
+
+
+
+
+      }
+  ]
+}
